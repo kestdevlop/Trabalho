@@ -1,0 +1,40 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+.castro{
+    align-items: center;
+    justify-content: center;
+    margin-top: 10%;
+    display: flex;
+    background-color: rgb(29, 46, 66);
+    
+}
+.login{
+    border-radius: 3px;
+   border: 2px solid gray;
+   padding: 10px;
+   width: 20rem;
+   height: 60vh;
+
+
+}
+h1{
+    text-align: center;
+    color: aqua;
+}
+h4{
+    border-radius: 20px;
+    width: 50%;
+    border: 1px solid gray;
+    text-align: center;
+    color: aliceblue;
+    cursor: pointer;
+}
+.form-control{
+    background-color: blue;
+}
+p{
+    color: aliceblue;
+}
